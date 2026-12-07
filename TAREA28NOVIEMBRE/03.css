@@ -1,0 +1,212 @@
+/* Estructura generada para: .P03>.C$*14>.R$*16 */
+body{background-color: rgba(171, 7, 236, 0.984);}
+.P03 {
+  display: flex;
+  width: fit-content;
+  animation: movimiento 2s infinite
+}
+
+.P03 > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.P03 > div > div {
+  width: 10px; /* Tamaño de cada píxel */
+  height: 10px;
+}
+
+.P03 .C1 .R5 { background-color: rgba(66, 66, 67, 0.984); }
+.P03 .C1 .R6 { background-color: rgba(69, 69, 70, 0.984); }
+.P03 .C1 .R7 { background-color: rgba(63, 63, 62, 0.984); }
+.P03 .C1 .R8 { background-color: rgba(65, 65, 64, 0.984); }
+.P03 .C1 .R9 { background-color: rgba(69, 69, 68, 0.984); }
+.P03 .C1 .R10 { background-color: rgba(65, 65, 65, 0.984); }
+.P03 .C1 .R11 { background-color: rgba(64, 64, 65, 0.984); }
+.P03 .C1 .R12 { background-color: rgba(75, 74, 75, 0.984); }
+.P03 .C2 .R3 { background-color: rgba(80, 81, 81, 1); }
+.P03 .C2 .R4 { background-color: rgba(71, 72, 73, 1); }
+.P03 .C2 .R5 { background-color: rgba(77, 77, 78, 1); }
+.P03 .C2 .R6 { background-color: rgba(228, 226, 215, 1); }
+.P03 .C2 .R7 { background-color: rgba(233, 230, 211, 1); }
+.P03 .C2 .R8 { background-color: rgba(232, 229, 212, 1); }
+.P03 .C2 .R9 { background-color: rgba(231, 228, 211, 1); }
+.P03 .C2 .R10 { background-color: rgba(232, 229, 212, 1); }
+.P03 .C2 .R11 { background-color: rgba(229, 228, 211, 1); }
+.P03 .C2 .R12 { background-color: rgba(73, 72, 71, 1); }
+.P03 .C2 .R13 { background-color: rgba(76, 76, 74, 1); }
+.P03 .C2 .R14 { background-color: rgba(86, 87, 87, 1); }
+.P03 .C3 .R2 { background-color: rgba(87, 86, 87, 1); }
+.P03 .C3 .R3 { background-color: rgba(66, 67, 65, 1); }
+.P03 .C3 .R4 { background-color: rgba(228, 223, 211, 1); }
+.P03 .C3 .R5 { background-color: rgba(231, 227, 194, 1); }
+.P03 .C3 .R6 { background-color: rgba(220, 192, 90, 1); }
+.P03 .C3 .R7 { background-color: rgba(223, 193, 72, 1); }
+.P03 .C3 .R8 { background-color: rgba(226, 192, 72, 1); }
+.P03 .C3 .R9 { background-color: rgba(226, 192, 72, 1); }
+.P03 .C3 .R10 { background-color: rgba(227, 192, 70, 1); }
+.P03 .C3 .R11 { background-color: rgba(219, 193, 92, 1); }
+.P03 .C3 .R12 { background-color: rgba(232, 225, 204, 1); }
+.P03 .C3 .R13 { background-color: rgba(225, 223, 208, 1); }
+.P03 .C3 .R14 { background-color: rgba(67, 67, 66, 1); }
+.P03 .C3 .R15 { background-color: rgba(94, 94, 94, 1); }
+.P03 .C4 .R2 { background-color: rgba(79, 77, 79, 1); }
+.P03 .C4 .R3 { background-color: rgba(228, 226, 211, 1); }
+.P03 .C4 .R4 { background-color: rgba(220, 190, 101, 1); }
+.P03 .C4 .R5 { background-color: rgba(224, 194, 63, 1); }
+.P03 .C4 .R6 { background-color: rgba(233, 192, 54, 1); }
+.P03 .C4 .R7 { background-color: rgba(229, 194, 47, 1); }
+.P03 .C4 .R8 { background-color: rgba(234, 191, 51, 1); }
+.P03 .C4 .R9 { background-color: rgba(232, 192, 51, 1); }
+.P03 .C4 .R10 { background-color: rgba(232, 192, 49, 1); }
+.P03 .C4 .R11 { background-color: rgba(232, 193, 51, 1); }
+.P03 .C4 .R12 { background-color: rgba(223, 195, 71, 1); }
+.P03 .C4 .R13 { background-color: rgba(217, 196, 94, 1); }
+.P03 .C4 .R14 { background-color: rgba(227, 223, 202, 1); }
+.P03 .C4 .R15 { background-color: rgba(87, 87, 86, 1); }
+.P03 .C5 .R1 { background-color: rgba(77, 77, 77, 0.988); }
+.P03 .C5 .R2 { background-color: rgba(68, 67, 67, 1); }
+.P03 .C5 .R3 { background-color: rgba(230, 228, 205, 1); }
+.P03 .C5 .R4 { background-color: rgba(223, 193, 85, 1); }
+.P03 .C5 .R5 { background-color: rgba(227, 190, 69, 1); }
+.P03 .C5 .R6 { background-color: rgba(228, 192, 70, 1); }
+.P03 .C5 .R7 { background-color: rgba(228, 192, 69, 1); }
+.P03 .C5 .R8 { background-color: rgba(228, 191, 72, 1); }
+.P03 .C5 .R9 { background-color: rgba(229, 191, 76, 1); }
+.P03 .C5 .R10 { background-color: rgba(228, 192, 73, 1); }
+.P03 .C5 .R11 { background-color: rgba(228, 191, 73, 1); }
+.P03 .C5 .R12 { background-color: rgba(228, 190, 72, 1); }
+.P03 .C5 .R13 { background-color: rgba(227, 192, 73, 1); }
+.P03 .C5 .R14 { background-color: rgba(215, 191, 93, 1); }
+.P03 .C5 .R15 { background-color: rgba(67, 61, 51, 1); }
+.P03 .C5 .R16 { background-color: rgba(87, 87, 87, 0.988); }
+.P03 .C6 .R1 { background-color: rgba(75, 75, 75, 0.988); }
+.P03 .C6 .R2 { background-color: rgba(226, 222, 212, 1); }
+.P03 .C6 .R3 { background-color: rgba(215, 194, 99, 1); }
+.P03 .C6 .R4 { background-color: rgba(234, 229, 195, 1); }
+.P03 .C6 .R5 { background-color: rgba(234, 228, 193, 1); }
+.P03 .C6 .R6 { background-color: rgba(235, 228, 197, 1); }
+.P03 .C6 .R7 { background-color: rgba(238, 230, 198, 1); }
+.P03 .C6 .R8 { background-color: rgba(236, 230, 199, 1); }
+.P03 .C6 .R9 { background-color: rgba(234, 229, 199, 1); }
+.P03 .C6 .R10 { background-color: rgba(237, 229, 198, 1); }
+.P03 .C6 .R11 { background-color: rgba(236, 230, 197, 1); }
+.P03 .C6 .R12 { background-color: rgba(231, 224, 190, 1); }
+.P03 .C6 .R13 { background-color: rgba(96, 84, 47, 1); }
+.P03 .C6 .R14 { background-color: rgba(227, 193, 71, 1); }
+.P03 .C6 .R15 { background-color: rgba(209, 187, 88, 1); }
+.P03 .C6 .R16 { background-color: rgba(87, 85, 83, 0.988); }
+.P03 .C7 .R1 { background-color: rgba(77, 77, 77, 0.988); }
+.P03 .C7 .R2 { background-color: rgba(228, 227, 212, 1); }
+.P03 .C7 .R3 { background-color: rgba(224, 190, 85, 1); }
+.P03 .C7 .R4 { background-color: rgba(234, 228, 201, 1); }
+.P03 .C7 .R5 { background-color: rgba(220, 194, 90, 1); }
+.P03 .C7 .R6 { background-color: rgba(225, 193, 77, 1); }
+.P03 .C7 .R7 { background-color: rgba(225, 193, 75, 1); }
+.P03 .C7 .R8 { background-color: rgba(225, 193, 78, 1); }
+.P03 .C7 .R9 { background-color: rgba(224, 191, 76, 1); }
+.P03 .C7 .R10 { background-color: rgba(226, 191, 74, 1); }
+.P03 .C7 .R11 { background-color: rgba(227, 193, 75, 1); }
+.P03 .C7 .R12 { background-color: rgba(217, 189, 89, 1); }
+.P03 .C7 .R13 { background-color: rgba(86, 81, 48, 1); }
+.P03 .C7 .R14 { background-color: rgba(232, 191, 68, 1); }
+.P03 .C7 .R15 { background-color: rgba(221, 185, 72, 1); }
+.P03 .C7 .R16 { background-color: rgba(85, 84, 82, 0.988); }
+.P03 .C8 .R1 { background-color: rgba(73, 73, 73, 0.988); }
+.P03 .C8 .R2 { background-color: rgba(228, 228, 218, 1); }
+.P03 .C8 .R3 { background-color: rgba(223, 191, 85, 1); }
+.P03 .C8 .R4 { background-color: rgba(235, 230, 201, 1); }
+.P03 .C8 .R5 { background-color: rgba(226, 192, 83, 1); }
+.P03 .C8 .R6 { background-color: rgba(228, 192, 71, 1); }
+.P03 .C8 .R7 { background-color: rgba(228, 193, 72, 1); }
+.P03 .C8 .R8 { background-color: rgba(228, 192, 71, 1); }
+.P03 .C8 .R9 { background-color: rgba(229, 193, 72, 1); }
+.P03 .C8 .R10 { background-color: rgba(229, 193, 72, 1); }
+.P03 .C8 .R11 { background-color: rgba(229, 192, 71, 1); }
+.P03 .C8 .R12 { background-color: rgba(217, 189, 86, 1); }
+.P03 .C8 .R13 { background-color: rgba(85, 77, 43, 1); }
+.P03 .C8 .R14 { background-color: rgba(231, 191, 76, 1); }
+.P03 .C8 .R15 { background-color: rgba(214, 191, 80, 1); }
+.P03 .C8 .R16 { background-color: rgba(81, 80, 79, 0.988); }
+.P03 .C9 .R1 { background-color: rgba(69, 69, 69, 0.988); }
+.P03 .C9 .R2 { background-color: rgba(85, 81, 74, 1); }
+.P03 .C9 .R3 { background-color: rgba(224, 189, 89, 1); }
+.P03 .C9 .R4 { background-color: rgba(90, 85, 67, 1); }
+.P03 .C9 .R5 { background-color: rgba(87, 77, 56, 1); }
+.P03 .C9 .R6 { background-color: rgba(86, 77, 51, 1); }
+.P03 .C9 .R7 { background-color: rgba(82, 73, 45, 1); }
+.P03 .C9 .R8 { background-color: rgba(85, 75, 48, 1); }
+.P03 .C9 .R9 { background-color: rgba(88, 77, 51, 1); }
+.P03 .C9 .R10 { background-color: rgba(83, 73, 46, 1); }
+.P03 .C9 .R11 { background-color: rgba(85, 73, 46, 1); }
+.P03 .C9 .R12 { background-color: rgba(85, 74, 52, 1); }
+.P03 .C9 .R13 { background-color: rgba(82, 73, 44, 1); }
+.P03 .C9 .R14 { background-color: rgba(213, 194, 81, 1); }
+.P03 .C9 .R15 { background-color: rgba(80, 73, 53, 1); }
+.P03 .C9 .R16 { background-color: rgba(80, 79, 78, 0.988); }
+.P03 .C10 .R1 { background-color: rgba(73, 73, 73, 0.988); }
+.P03 .C10 .R2 { background-color: rgba(71, 68, 61, 1); }
+.P03 .C10 .R3 { background-color: rgba(217, 193, 81, 1); }
+.P03 .C10 .R4 { background-color: rgba(222, 186, 71, 1); }
+.P03 .C10 .R5 { background-color: rgba(225, 187, 74, 1); }
+.P03 .C10 .R6 { background-color: rgba(220, 186, 74, 1); }
+.P03 .C10 .R7 { background-color: rgba(221, 187, 74, 1); }
+.P03 .C10 .R8 { background-color: rgba(220, 188, 75, 1); }
+.P03 .C10 .R9 { background-color: rgba(219, 190, 78, 1); }
+.P03 .C10 .R10 { background-color: rgba(220, 190, 77, 1); }
+.P03 .C10 .R11 { background-color: rgba(220, 188, 76, 1); }
+.P03 .C10 .R12 { background-color: rgba(222, 187, 72, 1); }
+.P03 .C10 .R13 { background-color: rgba(222, 187, 76, 1); }
+.P03 .C10 .R14 { background-color: rgba(219, 189, 87, 1); }
+.P03 .C10 .R15 { background-color: rgba(64, 61, 56, 1); }
+.P03 .C10 .R16 { background-color: rgba(81, 81, 82, 0.988); }
+.P03 .C11 .R2 { background-color: rgba(84, 82, 82, 1); }
+.P03 .C11 .R3 { background-color: rgba(90, 82, 61, 1); }
+.P03 .C11 .R4 { background-color: rgba(224, 190, 86, 1); }
+.P03 .C11 .R5 { background-color: rgba(228, 192, 68, 1); }
+.P03 .C11 .R6 { background-color: rgba(231, 191, 52, 1); }
+.P03 .C11 .R7 { background-color: rgba(232, 192, 51, 1); }
+.P03 .C11 .R8 { background-color: rgba(228, 192, 50, 1); }
+.P03 .C11 .R9 { background-color: rgba(227, 192, 52, 1); }
+.P03 .C11 .R10 { background-color: rgba(228, 193, 52, 1); }
+.P03 .C11 .R11 { background-color: rgba(231, 193, 52, 1); }
+.P03 .C11 .R12 { background-color: rgba(227, 190, 75, 1); }
+.P03 .C11 .R13 { background-color: rgba(221, 189, 88, 1); }
+.P03 .C11 .R14 { background-color: rgba(88, 81, 66, 1); }
+.P03 .C11 .R15 { background-color: rgba(88, 88, 87, 1); }
+.P03 .C12 .R2 { background-color: rgba(79, 78, 80, 1); }
+.P03 .C12 .R3 { background-color: rgba(60, 57, 57, 1); }
+.P03 .C12 .R4 { background-color: rgba(91, 83, 60, 1); }
+.P03 .C12 .R5 { background-color: rgba(99, 89, 58, 1); }
+.P03 .C12 .R6 { background-color: rgba(218, 192, 86, 1); }
+.P03 .C12 .R7 { background-color: rgba(229, 193, 69, 1); }
+.P03 .C12 .R8 { background-color: rgba(228, 191, 68, 1); }
+.P03 .C12 .R9 { background-color: rgba(228, 192, 69, 1); }
+.P03 .C12 .R10 { background-color: rgba(227, 192, 68, 1); }
+.P03 .C12 .R11 { background-color: rgba(221, 190, 83, 1); }
+.P03 .C12 .R12 { background-color: rgba(97, 85, 57, 1); }
+.P03 .C12 .R13 { background-color: rgba(92, 83, 65, 1); }
+.P03 .C12 .R14 { background-color: rgba(60, 59, 57, 1); }
+.P03 .C12 .R15 { background-color: rgba(87, 87, 86, 1); }
+.P03 .C13 .R4 { background-color: rgba(65, 65, 63, 1); }
+.P03 .C13 .R5 { background-color: rgba(65, 65, 60, 1); }
+.P03 .C13 .R6 { background-color: rgba(93, 84, 60, 1); }
+.P03 .C13 .R7 { background-color: rgba(90, 81, 52, 1); }
+.P03 .C13 .R8 { background-color: rgba(92, 83, 55, 1); }
+.P03 .C13 .R9 { background-color: rgba(96, 86, 59, 1); }
+.P03 .C13 .R10 { background-color: rgba(93, 82, 57, 1); }
+.P03 .C13 .R11 { background-color: rgba(89, 80, 58, 1); }
+.P03 .C13 .R12 { background-color: rgba(58, 58, 59, 1); }
+.P03 .C13 .R13 { background-color: rgba(75, 74, 75, 1); }
+.P03 .C14 .R6 { background-color: rgba(75, 74, 77, 0.984); }
+.P03 .C14 .R7 { background-color: rgba(58, 58, 60, 0.984); }
+.P03 .C14 .R8 { background-color: rgba(63, 63, 65, 0.984); }
+.P03 .C14 .R9 { background-color: rgba(68, 66, 70, 0.984); }
+.P03 .C14 .R10 { background-color: rgba(64, 62, 66, 0.984); }
+.P03 .C14 .R11 { background-color: rgba(77, 76, 77, 0.984); }
+
+@keyframes movimiento {
+  0%{}
+  50%{transform: translateX(100px);}
+  100%{transform: translateX(0);}
+}
